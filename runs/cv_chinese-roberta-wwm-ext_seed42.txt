@@ -1,0 +1,8 @@
+== cv_chinese-roberta-wwm-ext_seed42 OOF default ==
+[    with_na] total=0.6102703 | promise=0.8017 timeline=0.5992 evidence=0.6793 ev_quality=0.4464
+[      no_na] total=0.5817220 | promise=0.8017 timeline=0.5808 evidence=0.6828 ev_quality=0.3698
+[active_rows] total=0.6072285 | promise=0.8017 timeline=0.6024 evidence=0.7143 ev_quality=0.4064
+== cv_chinese-roberta-wwm-ext_seed42 OOF tuned t1=0.125 t2=0.1125 t3=0.4125 ==
+[    with_na] total=0.6126960 | promise=0.8054 timeline=0.6016 evidence=0.6790 ev_quality=0.4505
+[      no_na] total=0.5887357 | promise=0.8054 timeline=0.5838 evidence=0.6821 ev_quality=0.3871
+[active_rows] total=0.6198131 | promise=0.8054 timeline=0.6076 evidence=0.7125 ev_quality=0.4396

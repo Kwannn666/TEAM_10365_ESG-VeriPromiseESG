@@ -1,0 +1,53 @@
+{
+  "standalone": {
+    "promise_acc": 0.715,
+    "evidence_acc": 0.6785494775660725
+  },
+  "base_weighted": 0.63598,
+  "new_weighted": 0.63483,
+  "weighted_delta": -0.00115,
+  "promise_F1": [
+    0.8187,
+    0.8174
+  ],
+  "evidence_F1": [
+    0.7121,
+    0.7102
+  ],
+  "promise_delta": -0.00133,
+  "evidence_delta": -0.00192,
+  "per_fold_delta": [
+    -0.0007,
+    -0.0007,
+    0.0015,
+    -0.0028,
+    -0.0028
+  ],
+  "folds_non_neg": 1,
+  "oof_changed_rows": 7,
+  "rescued": 1,
+  "broke": 6,
+  "rescue_precision": 0.143,
+  "best_w_per_fold": {
+    "0": [
+      0.02,
+      0.0
+    ],
+    "1": [
+      0.15,
+      0.0
+    ],
+    "2": [
+      0.15,
+      0.0
+    ],
+    "3": [
+      0.15,
+      0.08
+    ],
+    "4": [
+      0.15,
+      0.08
+    ]
+  }
+}

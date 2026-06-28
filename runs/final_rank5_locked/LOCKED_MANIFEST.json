@@ -1,0 +1,66 @@
+{
+  "public_weighted_score": 0.6333961,
+  "public_rank": 5,
+  "safe_submission": "/workspace/submissions/sub_mdeberta_evidence_blend.csv",
+  "safe_md5": "c70f2007948f1178c29deed3a518c572",
+  "per_column_public": {
+    "promise_status": 0.8077,
+    "evidence_status": 0.7113,
+    "evidence_quality": 0.466,
+    "verification_timeline": 0.6358
+  },
+  "evidence_flips_vs_hybrid_base": [
+    {
+      "id": "12788",
+      "evidence_from": "N/A",
+      "evidence_to": "Yes",
+      "quality_from": "N/A",
+      "quality_to": "N/A"
+    },
+    {
+      "id": "13091",
+      "evidence_from": "Yes",
+      "evidence_to": "No",
+      "quality_from": "Not Clear",
+      "quality_to": "Not Clear"
+    },
+    {
+      "id": "13132",
+      "evidence_from": "N/A",
+      "evidence_to": "Yes",
+      "quality_from": "N/A",
+      "quality_to": "N/A"
+    },
+    {
+      "id": "13736",
+      "evidence_from": "N/A",
+      "evidence_to": "Yes",
+      "quality_from": "N/A",
+      "quality_to": "N/A"
+    }
+  ],
+  "n_evidence_flips": 4,
+  "artifacts": {
+    "/workspace/submissions/sub_mdeberta_evidence_blend.csv": {
+      "locked_copy": "runs/final_rank5_locked/sub_mdeberta_evidence_blend.csv",
+      "md5": "c70f2007948f1178c29deed3a518c572"
+    },
+    "/workspace/submissions/sub_hybrid_best_nohier.csv": {
+      "locked_copy": "runs/final_rank5_locked/sub_hybrid_best_nohier.csv",
+      "md5": "ba02c832ccbb2cf3c774c8238b27041a"
+    },
+    "runs/mdeberta_evidence_out.npz": {
+      "locked_copy": "runs/final_rank5_locked/mdeberta_evidence_out.npz",
+      "md5": "1456089d20be91a205e0a1399b22f715"
+    },
+    "colab/mdeberta_evidence_colab.py": {
+      "locked_copy": "runs/final_rank5_locked/mdeberta_evidence_colab.py",
+      "md5": "769de2b7609634ab16892e8d970a4403"
+    },
+    "esg/build_mdeberta_blend.py": {
+      "locked_copy": "runs/final_rank5_locked/build_mdeberta_blend.py",
+      "md5": "1ad24e54810a7a167408a54135d51e37"
+    }
+  },
+  "rule": "NEVER overwrite sub_mdeberta_evidence_blend.csv; all L6 outputs use NEW filenames"
+}

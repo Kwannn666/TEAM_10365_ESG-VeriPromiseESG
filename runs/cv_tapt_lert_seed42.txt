@@ -1,0 +1,8 @@
+== cv_tapt_lert_seed42 OOF default ==
+[    with_na] total=0.6101410 | promise=0.8019 timeline=0.6014 evidence=0.6786 ev_quality=0.4456
+[      no_na] total=0.5824016 | promise=0.8019 timeline=0.5841 evidence=0.6826 ev_quality=0.3704
+[active_rows] total=0.6096121 | promise=0.8019 timeline=0.6124 evidence=0.7156 ev_quality=0.4077
+== cv_tapt_lert_seed42 OOF tuned t1=0.2 t2=0.275 t3=0.0625 ==
+[    with_na] total=0.6149502 | promise=0.8021 timeline=0.6056 evidence=0.6825 ev_quality=0.4541
+[      no_na] total=0.5903615 | promise=0.8021 timeline=0.5900 evidence=0.6898 ev_quality=0.3842
+[active_rows] total=0.6210435 | promise=0.8021 timeline=0.6201 evidence=0.7243 ev_quality=0.4295

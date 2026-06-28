@@ -1,0 +1,4 @@
+== 01_tfidf_lr (train->val) ==
+[    with_na] total=0.4874259 | promise=0.6731 timeline=0.3758 evidence=0.5632 ev_quality=0.3642
+[      no_na] total=0.4875212 | promise=0.6731 timeline=0.3583 evidence=0.6219 ev_quality=0.3217
+[active_rows] total=0.5222967 | promise=0.6731 timeline=0.3828 evidence=0.6629 ev_quality=0.3754

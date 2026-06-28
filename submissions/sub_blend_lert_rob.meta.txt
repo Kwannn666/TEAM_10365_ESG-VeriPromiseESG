@@ -1,0 +1,13 @@
+sources: ['runs/cv_chinese-lert-base_seed42.npz', 'runs/cv_chinese-roberta-wwm-ext_seed42.npz']
+convention: with_na
+thresholds: t1=0.7375 t2=0.175 t3=0.4625
+OOF(with_na) total=0.6277881
+== blend_lert_rob OOF tuned (w2y tau_a=None) ==
+[    with_na] total=0.6277881 | promise=0.8142 timeline=0.6130 evidence=0.6965 ev_quality=0.4687
+[      no_na] total=0.5987185 | promise=0.8142 timeline=0.5918 evidence=0.6959 ev_quality=0.3953
+[active_rows] total=0.6241189 | promise=0.8142 timeline=0.6086 evidence=0.7187 ev_quality=0.4411
+test label counts:
+{'Yes': 1615, 'No': 385}
+{'already': 703, 'between_2_and_5_years': 444, 'more_than_5_years': 425, 'N/A': 385, 'within_2_years': 43}
+{'Yes': 1451, 'N/A': 385, 'No': 164}
+{'Clear': 1207, 'N/A': 549, 'Not Clear': 244}

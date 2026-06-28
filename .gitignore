@@ -1,0 +1,44 @@
+# ============================================================
+#  AI CUP 2026 ESG VeriPromiseESG — TEAM_10365  code package
+#  Only CODE + README + requirements + trained artifacts go up.
+# ============================================================
+
+# --- secrets: NEVER upload ---
+.secrets/
+*.env
+*api_key*
+*token*
+
+# --- huge downloaded model weights (HF auto-downloads these) ---
+.hf_cache/
+**/blobs/
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+
+# --- official competition data (do NOT redistribute) ---
+data/
+ESG 永續承諾驗證競賽 2026/
+
+# --- report files (contain personal contact info; submitted separately to report platform) ---
+paper/
+*.docx
+*.pdf
+
+# --- quarantined / downloaded external material ---
+rag_quarantine/
+external_audit_quarantine/
+external_dl_quarantine/
+runs/external_promiseeval/e5_emb.npz
+
+# --- internal notes / logs / junk ---
+ESG_competition_strategy.md
+ESG_next_steps_checklist.md
+開啟容器方法.txt
+*.log
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.claude/
+.git/

@@ -1,0 +1,56 @@
+{
+  "safe_file": "/workspace/submissions/sub_mdeberta_evidence_blend.csv",
+  "safe_md5": "c70f2007948f1178c29deed3a518c572",
+  "safe_md5_expected": "c70f2007948f1178c29deed3a518c572",
+  "safe_md5_ok": true,
+  "candidate_file": "/workspace/submissions/sub_mdeberta_evidence_w020_gamble.csv",
+  "candidate_md5": "42fa71a733c74b875dca5df13eff0c3b",
+  "blend_weight": 0.2,
+  "total_changed_cells": 5,
+  "changed_cells_by_column": {
+    "promise_status": 0,
+    "verification_timeline": 0,
+    "evidence_status": 5,
+    "evidence_quality": 0
+  },
+  "non_evidence_columns_modified": false,
+  "additional_evidence_flips_vs_safe": 5,
+  "evidence_transitions": [
+    {
+      "id": "12472",
+      "from": "N/A",
+      "to": "Yes"
+    },
+    {
+      "id": "13007",
+      "from": "N/A",
+      "to": "Yes"
+    },
+    {
+      "id": "13061",
+      "from": "N/A",
+      "to": "Yes"
+    },
+    {
+      "id": "13091",
+      "from": "No",
+      "to": "Yes"
+    },
+    {
+      "id": "13967",
+      "from": "N/A",
+      "to": "Yes"
+    }
+  ],
+  "hierarchy_violations_nonblocking": 49,
+  "schema_audit": {
+    "n_rows": 2000,
+    "ids_in_order_12001_14000": true,
+    "format_problems": [],
+    "labels_legal": true,
+    "no_missing": true
+  },
+  "restore_file": "/workspace/submissions/RESTORE_sub_mdeberta_evidence_blend.csv",
+  "restore_md5": "c70f2007948f1178c29deed3a518c572",
+  "restore_md5_ok": true
+}

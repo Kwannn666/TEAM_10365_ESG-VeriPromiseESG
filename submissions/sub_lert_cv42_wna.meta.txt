@@ -1,0 +1,13 @@
+sources: ['runs/cv_chinese-lert-base_seed42.npz']
+convention: with_na
+thresholds: t1=0.65 t2=0.2375 t3=0.3375
+OOF(with_na) total=0.6180930
+== lert_cv42_wna OOF tuned (w2y tau_a=None) ==
+[    with_na] total=0.6180930 | promise=0.8078 timeline=0.5932 evidence=0.6902 ev_quality=0.4586
+[      no_na] total=0.5903302 | promise=0.8078 timeline=0.5706 evidence=0.6935 ev_quality=0.3861
+[active_rows] total=0.6165823 | promise=0.8078 timeline=0.5904 evidence=0.7204 ev_quality=0.4295
+test label counts:
+{'Yes': 1664, 'No': 336}
+{'already': 739, 'between_2_and_5_years': 459, 'more_than_5_years': 427, 'N/A': 336, 'within_2_years': 39}
+{'Yes': 1475, 'N/A': 336, 'No': 189}
+{'Clear': 1192, 'N/A': 525, 'Not Clear': 283}

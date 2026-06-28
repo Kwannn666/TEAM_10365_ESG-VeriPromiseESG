@@ -1,0 +1,8 @@
+== cv_chinese-lert-base_seed1 OOF default ==
+[    with_na] total=0.6133982 | promise=0.8062 timeline=0.5870 evidence=0.6849 ev_quality=0.4532
+[      no_na] total=0.5857039 | promise=0.8062 timeline=0.5644 evidence=0.6886 ev_quality=0.3806
+[active_rows] total=0.6128531 | promise=0.8062 timeline=0.5887 evidence=0.7199 ev_quality=0.4210
+== cv_chinese-lert-base_seed1 OOF tuned t1=0.6375 t2=0.45 t3=0.4 ==
+[    with_na] total=0.6179474 | promise=0.8128 timeline=0.5899 evidence=0.6903 ev_quality=0.4566
+[      no_na] total=0.5884180 | promise=0.8128 timeline=0.5649 evidence=0.6904 ev_quality=0.3828
+[active_rows] total=0.6147691 | promise=0.8128 timeline=0.5880 evidence=0.7201 ev_quality=0.4228

@@ -1,0 +1,26 @@
+version: "3.9"
+
+services:
+  tabletennis-aicup:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: tabletennis-aicup
+    working_dir: /workspace
+    tty: true
+    stdin_open: true
+    shm_size: "16gb"
+    ports:
+      - "1001:8888"
+    volumes:
+      - ../:/workspace
+    environment:
+      - NVIDIA_VISIBLE_DEVICES=all
+      - PYTHONPATH=/workspace
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]

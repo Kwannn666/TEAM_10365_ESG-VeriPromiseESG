@@ -1,0 +1,111 @@
+{
+  "source_page": "http://MLpromise.nlpfin.com/ (301 -> Google Drive folder 1e4Ntcq3Gs2S7H4jfSwzd_HGvbzAWj37J)",
+  "training_folder_id": "1FuBVPCFMq8SRyEWmStIu8c5zyHwDo9eZ",
+  "split": "Training / Trainset",
+  "license": "CC BY-NC-SA 4.0",
+  "attribution": "Seki et al., ML-Promise (EMNLP 2025); SemEval-2025 Task 6 PromiseEval",
+  "languages_kept": [
+    "English",
+    "French",
+    "Japanese",
+    "Korean"
+  ],
+  "languages_excluded": [
+    "Chinese"
+  ],
+  "files": {
+    "English": {
+      "file": "PromiseEval_Trainset_English.json",
+      "sha256": "e84e47eec51dd85b12de5189d9f0f3372fd855b7b4eb4b6cbbef6c79ac904793",
+      "rows": 400,
+      "keys": [
+        "URL",
+        "page_number",
+        "data",
+        "promise_status",
+        "verification_timeline",
+        "evidence_status",
+        "evidence_quality"
+      ],
+      "promise_status_dist": {
+        "No": 87,
+        "Yes": 313
+      },
+      "evidence_status_dist": {
+        "No": 179,
+        "Yes": 221
+      }
+    },
+    "French": {
+      "file": "PromiseEval_Trainset_French.json",
+      "sha256": "50b8473f36c1fe433e2dd30cb69da23eb57ebdaf865511fb973396c784963ac2",
+      "rows": 400,
+      "keys": [
+        "URL",
+        "page_number",
+        "data",
+        "promise_status",
+        "verification_timeline",
+        "evidence_status",
+        "evidence_quality"
+      ],
+      "promise_status_dist": {
+        "Yes": 319,
+        "No": 81
+      },
+      "evidence_status_dist": {
+        "Yes": 271,
+        "No": 129
+      }
+    },
+    "Japanese": {
+      "file": "PromiseEval_Trainset_Japanese.json",
+      "sha256": "ab90367e83b43f0a14bd078f70fde1eaeb13d41ffb0ebd7081386aa7663589e2",
+      "rows": 400,
+      "keys": [
+        "data",
+        "URL",
+        "page_number",
+        "ESG_type",
+        "promise_status",
+        "promise_string",
+        "verification_timeline",
+        "evidence_status",
+        "evidence_string",
+        "evidence_quality"
+      ],
+      "promise_status_dist": {
+        "Yes": 356,
+        "No": 44
+      },
+      "evidence_status_dist": {
+        "Yes": 279,
+        "No": 77,
+        "N/A": 44
+      }
+    },
+    "Korean": {
+      "file": "PromiseEval_Trainset_Korean.json",
+      "sha256": "ced009a34cad9f77af1cd015ad1b82a85dbdb9c1c2407ede5d6bf578dabb287a",
+      "rows": 500,
+      "keys": [
+        "기업명",
+        "연도",
+        "page_number",
+        "promise_status",
+        "verification_timeline",
+        "evidence_status",
+        "evidence_quality",
+        "URL"
+      ],
+      "promise_status_dist": {
+        "Yes": 379,
+        "No": 121
+      },
+      "evidence_status_dist": {
+        "Yes": 378,
+        "No": 122
+      }
+    }
+  }
+}

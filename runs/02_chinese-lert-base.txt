@@ -1,0 +1,8 @@
+== 02_chinese-lert-base default thresholds ==
+[    with_na] total=0.5891638 | promise=0.7969 timeline=0.5331 evidence=0.6758 ev_quality=0.4202
+[      no_na] total=0.5583035 | promise=0.7969 timeline=0.5002 evidence=0.6813 ev_quality=0.3415
+[active_rows] total=0.5823609 | promise=0.7969 timeline=0.5170 evidence=0.7110 ev_quality=0.3775
+== 02_chinese-lert-base tuned t1=0.75 t2=0.2 t3=0.25 ==
+[    with_na] total=0.5989432 | promise=0.7969 timeline=0.5308 evidence=0.6883 ev_quality=0.4384
+[      no_na] total=0.5696814 | promise=0.7969 timeline=0.4959 evidence=0.6974 ev_quality=0.3620
+[active_rows] total=0.5932556 | promise=0.7969 timeline=0.5105 evidence=0.7214 ev_quality=0.4025

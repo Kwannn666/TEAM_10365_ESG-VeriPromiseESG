@@ -1,0 +1,29 @@
+{
+  "labeled_rows": 2000,
+  "promise_span": {
+    "yes_rows_with_span": 1627,
+    "align_exact": 1602,
+    "align_normalized": 1613,
+    "align_fuzzy_or_norm": 1614,
+    "align_rate_exact": 0.985,
+    "align_rate_normalized": 0.991,
+    "align_rate_usable": 0.992,
+    "bio_usable_rows": 1614,
+    "rows_with_pipe": 423,
+    "avg_fragments": 1.33,
+    "mean_span_char_coverage": 0.341
+  },
+  "evidence_span": {
+    "yes_rows_with_span": 1345,
+    "align_exact": 1318,
+    "align_normalized": 1327,
+    "align_fuzzy_or_norm": 1328,
+    "align_rate_exact": 0.98,
+    "align_rate_normalized": 0.987,
+    "align_rate_usable": 0.987,
+    "bio_usable_rows": 1328,
+    "rows_with_pipe": 351,
+    "avg_fragments": 1.38,
+    "mean_span_char_coverage": 0.518
+  }
+}

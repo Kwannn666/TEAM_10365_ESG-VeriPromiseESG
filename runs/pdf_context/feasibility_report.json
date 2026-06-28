@@ -1,0 +1,36 @@
+{
+  "feasibility": {
+    "labeled_rows": 2000,
+    "mapping_coverage": 0.876,
+    "open_success": 0.876,
+    "extract_success": 0.9937214611872146,
+    "snippet_hit_page_pm1": 0.752,
+    "snippet_hit_any_pm10": 0.763,
+    "page_offset_hist": {
+      "-9": 1,
+      "-2": 5,
+      "-1": 7,
+      "0": 1479,
+      "1": 18,
+      "2": 15,
+      "4": 1
+    },
+    "avg_sec_per_row": 0.351072874546051
+  },
+  "signal": {
+    "base_weighted": 0.6353919872288912,
+    "quality_F1_base": 0.47266287287681674,
+    "quality_F1_with_ctx": 0.46266245969696757,
+    "inc_base_feats_only": -0.0015563390800183985,
+    "inc_base_plus_context": -0.0035001446129472313,
+    "context_marginal": -0.0019438055329288328,
+    "oof_quality_flips": 84,
+    "per_fold_delta_with_ctx": [
+      -0.0069,
+      -0.0076,
+      -0.0001,
+      0.0027,
+      -0.0061
+    ]
+  }
+}

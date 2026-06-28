@@ -1,0 +1,29 @@
+{
+  "safe_md5": "c70f2007948f1178c29deed3a518c572",
+  "safe_md5_ok": true,
+  "reproduce_diff_nested_vs_safe": 5,
+  "oof": {
+    "additions": 0,
+    "rescued": 0,
+    "broken": 0,
+    "neutral_goldNo": 0,
+    "rescue_precision": 0.0,
+    "evidence_f1_base": 0.7121,
+    "evidence_f1_new": 0.7121,
+    "evidence_dF1": 0.0,
+    "per_fold_delta": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "folds_non_neg": 5
+  },
+  "oof_gate": {
+    "Evidence dF1 > 0": false,
+    "rescued > broken": false,
+    ">=3/5 folds non-neg": true
+  },
+  "decision": "DO NOT SUBMIT"
+}
